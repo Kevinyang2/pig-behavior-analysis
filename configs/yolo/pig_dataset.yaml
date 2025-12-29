@@ -1,0 +1,44 @@
+# Pig Detection Dataset Configuration
+# =====================================
+# 
+# 数据集目录结构:
+# dataset/
+# ├── images/
+# │   ├── train/
+# │   │   ├── img001.jpg
+# │   │   └── ...
+# │   └── val/
+# │       ├── img001.jpg
+# │       └── ...
+# └── labels/
+#     ├── train/
+#     │   ├── img001.txt
+#     │   └── ...
+#     └── val/
+#         ├── img001.txt
+#         └── ...
+#
+# 标注格式 (YOLO):
+# class x_center y_center width height
+# 例如: 0 0.5 0.5 0.3 0.4
+
+# 数据集路径 (绝对路径)
+path: /path/to/your/dataset
+
+# 训练/验证/测试图像目录 (相对于 path)
+train: images/train
+val: images/val
+# test: images/test  # 可选
+
+# 类别数量
+nc: 1
+
+# 类别名称
+names: 
+  0: pig
+
+# 可选: 下载脚本
+# download: |
+#   from utils.datasets import download
+#   download(url='https://...', dir=path)
+

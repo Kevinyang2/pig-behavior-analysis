@@ -1,0 +1,62 @@
+# =============================================
+# Pig Behavior Analysis - Python Dependencies
+# =============================================
+
+# Core
+numpy>=1.21.0
+opencv-python>=4.5.0
+torch>=1.9.0
+torchvision>=0.10.0
+
+# YOLO Detection
+ultralytics>=8.0.0
+
+# Tracking
+scipy>=1.7.0
+lap>=0.4.0
+filterpy>=1.4.5
+scikit-learn>=0.24.0
+
+# ReID (optional)
+ftfy>=6.0.0
+regex>=2021.8.0
+gdown>=4.4.0
+
+# Action Recognition (MMAction2)
+# Install via mim:
+# mim install mmengine mmcv mmdet mmaction2
+mmengine>=0.8.0
+# mmcv>=2.0.0  # install via mim
+# mmdet>=3.0.0  # install via mim
+# mmaction2>=1.0.0  # install via mim
+
+# Utilities
+tqdm>=4.61.0
+loguru>=0.5.0
+pyyaml>=5.4.0
+Pillow>=8.0.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Evaluation (optional)
+# For MOT evaluation
+# git clone https://github.com/JonathonLuiten/TrackEval.git
+
+# =============================================
+# Installation Commands:
+# =============================================
+# 
+# 1. Basic installation:
+#    pip install -r requirements.txt
+#
+# 2. MMAction2 installation:
+#    pip install openmim
+#    mim install mmengine mmcv mmdet mmaction2
+#
+# 3. ReID weights (optional):
+#    Download from: https://github.com/KaiyangZhou/deep-person-reid
+#    Place in: weights/osnet_x0_25_msmt17.pt
+# =============================================
+

@@ -1,0 +1,6 @@
+
+train: /home/BXN/ultralytics/data/roboflowdata/train
+val: /home/BXN/ultralytics/data/roboflowdata/vali
+
+nc: 1
+names: ['tomato']
